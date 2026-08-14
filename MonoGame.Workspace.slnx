@@ -1,0 +1,46 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/DesktopGL/">
+    <Project Path="monogame/MonoGame.Framework/MonoGame.Framework.DesktopGL.csproj" />
+    <Project Path="monogame/Tests/MonoGame.Tests.DesktopGL.csproj" />
+  </Folder>
+  <Folder Name="/FrameworkTests/">
+    <Project Path="monogame-framework-tests/FrameworkTests.Content/FrameworkTests.Content.csproj" />
+    <Project Path="monogame-framework-tests/FrameworkTests.Core/FrameworkTests.Core.csproj" />
+    <Project Path="monogame-framework-tests/FrameworkTests.Core/FrameworkTests.Native.Core.csproj" />
+    <Project Path="monogame-framework-tests/FrameworkTests.DesktopGL/FrameworkTests.DesktopGL.csproj" />
+    <Project Path="monogame-framework-tests/FrameworkTests.DesktopVK/FrameworkTests.DesktopVK.csproj" />
+    <Project Path="monogame-framework-tests/FrameworkTests.OpenGL/FrameworkTests.OpenGL.csproj" />
+    <Project Path="monogame-framework-tests/FrameworkTests.WindowsDX/FrameworkTests.WindowsDX.csproj" />
+    <Project Path="monogame-framework-tests/FrameworkTests.WindowsDX12/FrameworkTests.WindowsDX12.csproj" />
+  </Folder>
+  <Folder Name="/native/">
+    <Project Path="monogame/MonoGame.Framework/MonoGame.Framework.Native.csproj" />
+    <Project Path="monogame/native/monogame/desktopgl.vcxproj" Id="72d4243f-de3e-d9b5-277d-8a5b9326b70a" />
+    <Project Path="monogame/native/monogame/desktopvk.vcxproj" Id="60d6243f-cc40-d9b5-157f-8a5b8128b70a" />
+    <Project Path="monogame/native/monogame/windowsdx.vcxproj" Id="cc33db03-389e-8f7a-81dc-4020ed856dcf" />
+    <Project Path="monogame/Tests/MonoGame.Tests.DesktopVK.csproj">
+      <Platform Solution="*|ARM64" Project="ARM64" />
+      <Platform Solution="*|x64" Project="x64" />
+    </Project>
+    <Project Path="monogame/Tests/MonoGame.Tests.OpenGL.csproj">
+      <Platform Solution="*|ARM64" Project="ARM64" />
+      <Platform Solution="*|x64" Project="x64" />
+    </Project>
+    <Project Path="monogame/Tests/MonoGame.Tests.WindowsDX12.csproj">
+      <Platform Solution="*|ARM64" Project="ARM64" />
+      <Platform Solution="*|x64" Project="x64" />
+    </Project>
+  </Folder>
+  <Folder Name="/pipeline/">
+    <Project Path="monogame/MonoGame.Framework.Content.Pipeline/MonoGame.Framework.Content.Pipeline.csproj" />
+  </Folder>
+  <Folder Name="/WindowsDX/">
+    <Project Path="monogame/MonoGame.Framework/MonoGame.Framework.WindowsDX.csproj" />
+    <Project Path="monogame/Tests/MonoGame.Tests.WindowsDX.csproj" />
+  </Folder>
+</Solution>
