@@ -4,6 +4,9 @@
     <Platform Name="ARM64" />
     <Platform Name="x64" />
   </Configurations>
+  <Folder Name="/Build/">
+    <Project Path="monogame/build/Build.csproj" />
+  </Folder>
   <Folder Name="/DesktopGL/">
     <Project Path="monogame/MonoGame.Framework/MonoGame.Framework.DesktopGL.csproj" />
     <Project Path="monogame/Tests/MonoGame.Tests.DesktopGL.csproj" />
